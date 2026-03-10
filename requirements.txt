@@ -1,0 +1,6 @@
+langchain 
+langchain-community 
+gradio
+ollama
+chromadb 
+python-dotenv
